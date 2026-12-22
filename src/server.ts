@@ -105,7 +105,7 @@ app.post(
 // is matched first and therefore does not pass through this limiter.
 const apiRateLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
-  limit: 300,
+  limit: 150,
   standardHeaders: "draft-7",
   legacyHeaders: false,
   message: {
